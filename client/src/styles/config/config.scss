@@ -1,0 +1,71 @@
+$primary-color: #33A1E0;
+$gray:#EFEFEF;
+
+.custom-input {
+    border: 0;
+    outline: 0;
+    padding: 10px 5px;
+    width: 100%;
+    font-size: 20px;
+    background-color: $gray;
+    color: $primary-color;
+    border-radius: 5px;
+    transition: 0.3s ease-out;
+    &::placeholder {
+        opacity: 0.2;
+    }
+    &:focus {
+        border-bottom: 2px solid $primary-color;
+    }
+}
+.alert-text {
+    cursor: pointer;
+    color: $primary-color;
+    text-decoration: underline;
+    font-size: 13px;
+}
+.icon {
+    color: $primary-color;
+    cursor: pointer;
+    border-radius: 50%;
+    &:hover {
+        color: white;
+        background-color: $primary-color;
+    }
+}
+.custom-button {
+    border: 0;
+    outline: 0;
+    width: 103%;
+    font-size: 20px;
+    padding: 10px 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    background-color: $primary-color;
+    color: white;
+    transition: 0.3s;
+    &:hover {
+        cursor: pointer;
+        transform: scale(1.05);
+    }
+}
+
+.header-title {
+    color: $primary-color;
+    font-size: 23px;
+    cursor: pointer;
+    .sign {
+        opacity: 0;
+        font-size: 20px;
+        transition: 0.3s;
+        cursor: pointer;
+    }
+    &:hover .sign {
+        opacity: 1;
+    }
+}
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* for Chrome, Safari, and Opera */
+}

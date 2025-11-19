@@ -1,0 +1,1 @@
+export const PrimaryColor = "#33A1E0"

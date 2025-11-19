@@ -1,0 +1,21 @@
+@import './config/config.scss';
+
+.controls {
+    position: absolute;
+    top: 0;
+    right: -70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 50px;
+    transition: 0.3s;
+}
+
+ .control {
+        transition: 0.3s;
+    }
+    .control:hover {
+        transform: scale(1.1);
+        cursor: pointer;
+    }
